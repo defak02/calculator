@@ -1,0 +1,77 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 360px;
+  height: 460px;
+  background-color: #4f797b;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  margin: auto;
+}
+
+.show {
+  width: 280px;
+  height: 60px;
+  background-color: #f4fafa;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 15px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+  border: 1px solid #b8d0d1;
+}
+
+.tovchs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.numbers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.actions {
+  width: 100px;
+  height: 200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e2eff0;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.actions button {
+  background-color: #f5a623;
+  color: white;
+}
+
+.actions button:hover {
+  background-color: #e09214;
+}
